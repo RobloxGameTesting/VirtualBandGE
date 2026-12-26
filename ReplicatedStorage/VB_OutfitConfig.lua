@@ -1,0 +1,395 @@
+return {
+	Enabled = true,
+	StoreName = "VB_Outfits_v1",
+	CodeStoreName = "VB_OutfitCodes_v1",
+	DiscoverStoreName = "VB_OutfitDiscover_v1",
+	DiscoverMax = 60,
+	DiscoverPerPlayer = 3,
+	DiscoverCacheSeconds = 45,
+	MaxOutfits = 30,
+	MaxFolders = 10,
+	MaxItemsPerOutfit = 20,
+	MaxAccessories = 10,
+	NameMaxLength = 24,
+	CodeLength = 8,
+	CodeAlphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789",
+	MaxShareCodes = 5,
+	ImportFailLimit = 5,
+	ImportFailLockSeconds = 60,
+
+	Cooldowns = {
+		data = 1,
+		save = 1,
+		delete = 0.75,
+		rename = 0.75,
+		wear = 1.5,
+		share = 2,
+		revoke = 1,
+		import = 3,
+		buy = 2,
+		owned = 0.4,
+		ownedList = 1.5,
+		folder = 0.5,
+		discoverPost = 10,
+		discoverList = 2,
+	},
+	ResolveCacheSeconds = 600,
+
+	Tabs = {
+		{
+			id = "featured",
+			label = "Featured",
+			tint = Color3.fromRGB(70, 170, 255),
+			filters = {
+				{
+					id = "top",
+					label = "Bestselling",
+					sort = "Bestselling",
+					assets = {
+						"Hat",
+						"HairAccessory",
+						"FaceAccessory",
+						"NeckAccessory",
+						"ShoulderAccessory",
+						"BackAccessory",
+						"ShirtAccessory",
+						"JacketAccessory",
+						"PantsAccessory",
+						"Shirt",
+						"Pants",
+					},
+				}, {
+					id = "loved",
+					label = "Most loved",
+					sort = "MostFavorited",
+					assets = {
+						"Hat",
+						"HairAccessory",
+						"FaceAccessory",
+						"NeckAccessory",
+						"ShoulderAccessory",
+						"BackAccessory",
+						"ShirtAccessory",
+						"JacketAccessory",
+						"PantsAccessory",
+						"Shirt",
+						"Pants",
+					},
+				}, {
+					id = "new",
+					label = "New",
+					sort = "RecentlyCreated",
+					assets = {
+						"Hat",
+						"HairAccessory",
+						"FaceAccessory",
+						"NeckAccessory",
+						"ShoulderAccessory",
+						"BackAccessory",
+						"ShirtAccessory",
+						"JacketAccessory",
+						"PantsAccessory",
+						"Shirt",
+						"Pants",
+					},
+				}, {
+					id = "picks",
+					label = "Roblox picks",
+					category = "Featured",
+					assets = {
+						"Hat",
+						"HairAccessory",
+						"FaceAccessory",
+						"NeckAccessory",
+						"ShoulderAccessory",
+						"BackAccessory",
+						"ShirtAccessory",
+						"JacketAccessory",
+						"PantsAccessory",
+						"Shirt",
+						"Pants",
+					},
+				},
+			},
+		}, {
+			id = "clothing",
+			label = "Clothing",
+			tint = Color3.fromRGB(60, 200, 110),
+			filters = {
+				{
+					id = "all",
+					label = "All",
+					assets = {
+						"Shirt",
+						"Pants",
+						"TShirt",
+						"ShirtAccessory",
+						"PantsAccessory",
+						"JacketAccessory",
+						"SweaterAccessory",
+						"ShortsAccessory",
+						"TShirtAccessory",
+						"DressSkirtAccessory",
+						"LeftShoeAccessory",
+						"RightShoeAccessory",
+					},
+				}, {
+					id = "classic",
+					label = "Classic",
+					assets = { "Shirt", "Pants", "TShirt" },
+				}, {
+					id = "layered",
+					label = "Layered",
+					assets = {
+						"ShirtAccessory",
+						"PantsAccessory",
+						"JacketAccessory",
+						"SweaterAccessory",
+						"ShortsAccessory",
+						"TShirtAccessory",
+						"DressSkirtAccessory",
+					},
+				}, {
+					id = "tshirts",
+					label = "T-Shirts",
+					assets = { "TShirt", "TShirtAccessory" },
+				}, {
+					id = "shirts",
+					label = "Shirts",
+					assets = { "Shirt", "ShirtAccessory", "SweaterAccessory" },
+				}, {
+					id = "jackets",
+					label = "Jackets",
+					assets = { "JacketAccessory" },
+				}, {
+					id = "pants",
+					label = "Pants",
+					assets = { "Pants", "PantsAccessory", "ShortsAccessory" },
+				}, {
+					id = "dresses",
+					label = "Dresses",
+					assets = { "DressSkirtAccessory" },
+				}, {
+					id = "shoes",
+					label = "Shoes",
+					assets = { "LeftShoeAccessory", "RightShoeAccessory" },
+				},
+			},
+		}, {
+			id = "hair",
+			label = "Hair",
+			tint = Color3.fromRGB(200, 70, 230),
+			filters = {
+				{
+					id = "all",
+					label = "All Hair",
+					assets = { "HairAccessory" },
+				}, {
+					id = "bangs",
+					label = "Bangs",
+					keyword = "bangs",
+					assets = { "HairAccessory" },
+				}, {
+					id = "long",
+					label = "Long",
+					keyword = "long",
+					assets = { "HairAccessory" },
+				}, {
+					id = "short",
+					label = "Short",
+					keyword = "short",
+					assets = { "HairAccessory" },
+				}, {
+					id = "ponytail",
+					label = "Ponytails",
+					keyword = "ponytail",
+					assets = { "HairAccessory" },
+				}, {
+					id = "extensions",
+					label = "Extensions",
+					keyword = "extension",
+					assets = { "HairAccessory" },
+				},
+			},
+		}, {
+			id = "faces",
+			label = "Faces",
+			tint = Color3.fromRGB(255, 180, 60),
+			filters = {
+				{
+					id = "heads",
+					label = "Dynamic Heads",
+					bundles = { "DynamicHead" },
+				}, {
+					id = "classic",
+					label = "Classic Faces",
+					assets = { "Face" },
+				},
+			},
+		}, {
+			id = "makeup",
+			label = "Makeup",
+			tint = Color3.fromRGB(255, 110, 150),
+			note = "Makeup, eyebrows and eyelashes show on Dynamic Heads.",
+			filters = {
+				{
+					id = "all",
+					label = "All",
+					assets = {
+						"FaceMakeup",
+						"LipMakeup",
+						"EyeMakeup",
+						"EyebrowAccessory",
+						"EyelashAccessory",
+					},
+				}, {
+					id = "face",
+					label = "Face",
+					assets = { "FaceMakeup" },
+				}, {
+					id = "lips",
+					label = "Lips",
+					assets = { "LipMakeup" },
+				}, {
+					id = "eyes",
+					label = "Eyes",
+					assets = { "EyeMakeup" },
+				}, {
+					id = "brows",
+					label = "Eyebrows",
+					assets = { "EyebrowAccessory" },
+				}, {
+					id = "lashes",
+					label = "Eyelashes",
+					assets = { "EyelashAccessory" },
+				},
+			},
+		}, {
+			id = "accessories",
+			label = "Accessories",
+			tint = Color3.fromRGB(240, 70, 90),
+			filters = {
+				{
+					id = "all",
+					label = "All",
+					assets = {
+						"Hat",
+						"FaceAccessory",
+						"NeckAccessory",
+						"ShoulderAccessory",
+						"FrontAccessory",
+						"BackAccessory",
+						"WaistAccessory",
+					},
+				}, {
+					id = "hats",
+					label = "Hats",
+					assets = { "Hat" },
+				}, {
+					id = "face",
+					label = "Face",
+					assets = { "FaceAccessory" },
+				}, {
+					id = "neck",
+					label = "Neck",
+					assets = { "NeckAccessory" },
+				}, {
+					id = "shoulder",
+					label = "Shoulder",
+					assets = { "ShoulderAccessory" },
+				}, {
+					id = "front",
+					label = "Front",
+					assets = { "FrontAccessory" },
+				}, {
+					id = "back",
+					label = "Back",
+					assets = { "BackAccessory" },
+				}, {
+					id = "waist",
+					label = "Waist",
+					assets = { "WaistAccessory" },
+				},
+			},
+		}, {
+			id = "animations",
+			label = "Animations",
+			tint = Color3.fromRGB(110, 120, 255),
+			filters = {
+				{
+					id = "packs",
+					label = "Anim Packs",
+					bundles = { "Animations" },
+				}, {
+					id = "emotes",
+					label = "Emotes",
+					assets = { "EmoteAnimation" },
+				},
+			},
+		}, {
+			id = "limiteds",
+			label = "Limiteds",
+			tint = Color3.fromRGB(230, 200, 60),
+			note = "Limiteds can be tried on here, but only worn if you own them. They are not sold here.",
+			filters = {
+				{
+					id = "all",
+					label = "All",
+					sales = "Collectibles",
+					offSale = true,
+					assets = {
+						"Hat",
+						"HairAccessory",
+						"FaceAccessory",
+						"NeckAccessory",
+						"ShoulderAccessory",
+						"FrontAccessory",
+						"BackAccessory",
+						"WaistAccessory",
+					},
+				}, {
+					id = "hats",
+					label = "Hats",
+					sales = "Collectibles",
+					offSale = true,
+					assets = { "Hat" },
+				}, {
+					id = "hair",
+					label = "Hair",
+					sales = "Collectibles",
+					offSale = true,
+					assets = { "HairAccessory" },
+				}, {
+					id = "face",
+					label = "Face",
+					sales = "Collectibles",
+					offSale = true,
+					assets = { "FaceAccessory" },
+				}, {
+					id = "back",
+					label = "Back",
+					sales = "Collectibles",
+					offSale = true,
+					assets = { "BackAccessory", "WaistAccessory", "ShoulderAccessory" },
+				},
+			},
+		},
+	},
+
+	BodyTab = {
+		id = "bodybundles",
+		label = "Bundles",
+		filters = {
+			{ id = "body", label = "Body bundles", bundles = { "BodyParts" } },
+		},
+	},
+
+	Sorts = {
+		{ id = "Relevance", label = "Relevance" },
+		{ id = "MostFavorited", label = "Most favorited" },
+		{ id = "Bestselling", label = "Bestselling" },
+		{ id = "RecentlyCreated", label = "Newest" },
+		{ id = "PriceLowToHigh", label = "Price: low to high" },
+		{ id = "PriceHighToLow", label = "Price: high to low" },
+	},
+}

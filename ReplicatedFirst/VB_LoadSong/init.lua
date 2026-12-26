@@ -1,0 +1,1 @@
+return require(script:WaitForChild("GodRestYe", 15))
